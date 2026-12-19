@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "265148807899",
+    "project_id": "printingshop-1be27",
+    "storage_bucket": "printingshop-1be27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265148807899:android:bbfd98fb806bdb63f2eafe",
+        "android_client_info": {
+          "package_name": "com.example.printease_flutter_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "265148807899-51h51ofbnjt6mb338pbpalsqf6nauvch.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.printease_flutter_project",
+            "certificate_hash": "34b7c232a4f33a73e75f05d3e32e2ad3ff3ba8bf"
+          }
+        },
+        {
+          "client_id": "265148807899-7lf6qbr9k0skf3v2k9usr4ebo8j7dfo3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDo2BIpOHIIYlQvMaSOPmoWdKts7Q5ujec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "265148807899-7lf6qbr9k0skf3v2k9usr4ebo8j7dfo3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "265148807899-f30its5be54kppnr4hh7oqq01etq399i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.printeaseFlutterProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
